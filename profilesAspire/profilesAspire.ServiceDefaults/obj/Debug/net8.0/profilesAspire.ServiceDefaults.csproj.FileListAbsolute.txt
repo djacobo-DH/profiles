@@ -1,0 +1,12 @@
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\bin\Debug\net8.0\profilesAspire.ServiceDefaults.deps.json
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\bin\Debug\net8.0\profilesAspire.ServiceDefaults.dll
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\bin\Debug\net8.0\profilesAspire.ServiceDefaults.pdb
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.AssemblyInfo.cs
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.dll
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\refint\profilesAspire.ServiceDefaults.dll
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\profilesAspire.ServiceDefaults.pdb
+C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ServiceDefaults\obj\Debug\net8.0\ref\profilesAspire.ServiceDefaults.dll
