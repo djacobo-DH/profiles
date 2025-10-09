@@ -15,5 +15,5 @@ public class profilesAspire_Web : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the profilesAspire_Web project.
     /// </summary>
-    public string ProjectPath => """C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.Web\profilesAspire.Web.csproj""";
+    public string ProjectPath => """/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.Web/profilesAspire.Web.csproj""";
 }

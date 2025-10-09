@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace profilesAspire.ApiService.Models;
-
+namespace profilesAspire.ApiService.Models
+{
 public class TodoContext : DbContext
 {
     public TodoContext(DbContextOptions<TodoContext> options)
@@ -20,4 +20,6 @@ public class TodoContext : DbContext
 
             base.OnModelCreating(modelBuilder);
     }
+}
+
 }

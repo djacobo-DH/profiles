@@ -2207,19 +2207,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\": {}
+    "/Users/davidjacobocastillo/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.Web\\profilesAspire.Web.csproj",
+      "projectUniqueName": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.Web/profilesAspire.Web.csproj",
       "projectName": "profilesAspire.Web",
-      "projectPath": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.Web\\profilesAspire.Web.csproj",
-      "packagesPath": "C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.Web\\obj\\",
+      "projectPath": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.Web/profilesAspire.Web.csproj",
+      "packagesPath": "/Users/davidjacobocastillo/.nuget/packages/",
+      "outputPath": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.Web/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\DavidJacoboCastillo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/davidjacobocastillo/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -2231,8 +2231,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.ServiceDefaults\\profilesAspire.ServiceDefaults.csproj": {
-              "projectPath": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.ServiceDefaults\\profilesAspire.ServiceDefaults.csproj"
+            "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.ServiceDefaults/profilesAspire.ServiceDefaults.csproj": {
+              "projectPath": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.ServiceDefaults/profilesAspire.ServiceDefaults.csproj"
             }
           }
         }
@@ -2271,7 +2271,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

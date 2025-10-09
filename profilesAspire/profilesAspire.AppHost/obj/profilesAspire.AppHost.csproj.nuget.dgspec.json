@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\profilesAspire.AppHost.csproj": {}
+    "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost/profilesAspire.AppHost.csproj": {}
   },
   "projects": {
-    "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\profilesAspire.AppHost.csproj": {
+    "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost/profilesAspire.AppHost.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\profilesAspire.AppHost.csproj",
+        "projectUniqueName": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost/profilesAspire.AppHost.csproj",
         "projectName": "profilesAspire.AppHost",
-        "projectPath": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\profilesAspire.AppHost.csproj",
-        "packagesPath": "C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\obj\\",
+        "projectPath": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost/profilesAspire.AppHost.csproj",
+        "packagesPath": "/Users/davidjacobocastillo/.nuget/packages/",
+        "outputPath": "/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\DavidJacoboCastillo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/davidjacobocastillo/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -44,7 +44,7 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
-            "Aspire.Dashboard.Sdk.win-x64": {
+            "Aspire.Dashboard.Sdk.osx-arm64": {
               "target": "Package",
               "version": "[9.5.1, )",
               "autoReferenced": true
@@ -53,7 +53,11 @@
               "target": "Package",
               "version": "[9.5.1, )"
             },
-            "Aspire.Hosting.Orchestration.win-x64": {
+            "Aspire.Hosting.NodeJs": {
+              "target": "Package",
+              "version": "[9.5.1, )"
+            },
+            "Aspire.Hosting.Orchestration.osx-arm64": {
               "target": "Package",
               "version": "[9.5.1, )",
               "autoReferenced": true
@@ -79,7 +83,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

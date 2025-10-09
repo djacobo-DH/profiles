@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("profilesAspire.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a2519b356499cce9530ff0c26acdc36cfc16d36")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0eb113e84e3b0c9270270d64fd07c2ec4bddcff")]
 [assembly: System.Reflection.AssemblyProductAttribute("profilesAspire.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("profilesAspire.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

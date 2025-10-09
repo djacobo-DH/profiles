@@ -8,16 +8,17 @@
     ".NETCoreApp,Version=v9.0": {
       "profilesAspire.AppHost/1.0.0": {
         "dependencies": {
-          "Aspire.Dashboard.Sdk.win-x64": "9.5.1",
+          "Aspire.Dashboard.Sdk.osx-arm64": "9.5.1",
           "Aspire.Hosting.AppHost": "9.5.1",
-          "Aspire.Hosting.Orchestration.win-x64": "9.5.1",
+          "Aspire.Hosting.NodeJs": "9.5.1",
+          "Aspire.Hosting.Orchestration.osx-arm64": "9.5.1",
           "Aspire.Hosting.PostgreSQL": "9.5.1"
         },
         "runtime": {
           "profilesAspire.AppHost.dll": {}
         }
       },
-      "Aspire.Dashboard.Sdk.win-x64/9.5.1": {},
+      "Aspire.Dashboard.Sdk.osx-arm64/9.5.1": {},
       "Aspire.Hosting/9.5.1": {
         "dependencies": {
           "AspNetCore.HealthChecks.Uris": "9.0.0",
@@ -126,7 +127,41 @@
           }
         }
       },
-      "Aspire.Hosting.Orchestration.win-x64/9.5.1": {},
+      "Aspire.Hosting.NodeJs/9.5.1": {
+        "dependencies": {
+          "AspNetCore.HealthChecks.Uris": "9.0.0",
+          "Aspire.Hosting": "9.5.1",
+          "Google.Protobuf": "3.32.0",
+          "Grpc.AspNetCore": "2.71.0",
+          "Grpc.Net.ClientFactory": "2.71.0",
+          "Grpc.Tools": "2.72.0",
+          "Humanizer.Core": "2.14.1",
+          "JsonPatch.Net": "3.3.0",
+          "KubernetesClient": "17.0.14",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.9",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9",
+          "Microsoft.Extensions.Diagnostics.HealthChecks": "9.0.9",
+          "Microsoft.Extensions.Hosting": "9.0.9",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.9",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Extensions.Options": "9.0.9",
+          "Microsoft.Extensions.Primitives": "9.0.9",
+          "Newtonsoft.Json": "13.0.3",
+          "Polly.Core": "8.6.3",
+          "Semver": "3.0.0",
+          "StreamJsonRpc": "2.22.11",
+          "System.IO.Hashing": "9.0.8"
+        },
+        "runtime": {
+          "lib/net8.0/Aspire.Hosting.NodeJs.dll": {
+            "assemblyVersion": "9.5.1.0",
+            "fileVersion": "9.500.125.50211"
+          }
+        }
+      },
+      "Aspire.Hosting.Orchestration.osx-arm64/9.5.1": {},
       "Aspire.Hosting.PostgreSQL/9.5.1": {
         "dependencies": {
           "AspNetCore.HealthChecks.NpgSql": "9.0.0",
@@ -969,6 +1004,12 @@
           }
         },
         "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.925.41916"
+          },
           "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll": {
             "rid": "win",
             "assetType": "runtime",
@@ -1002,12 +1043,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Aspire.Dashboard.Sdk.win-x64/9.5.1": {
+    "Aspire.Dashboard.Sdk.osx-arm64/9.5.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Zs68NyitFQBZ7QttAxvFS5nrCy/KL1uuCi4aBr96vGr3KhXMue05rU8wMIwhwPLj49nxSE8mk1yJ12KC/Vk8mw==",
-      "path": "aspire.dashboard.sdk.win-x64/9.5.1",
-      "hashPath": "aspire.dashboard.sdk.win-x64.9.5.1.nupkg.sha512"
+      "sha512": "sha512-A/0EzJrW0S5slhG5cJ4fY2iKo4aSK7TRQOaV8oRI9JXSnxZoj3pOb0OhFAsVNMctheZMpW2vDnLTLpats1cnhw==",
+      "path": "aspire.dashboard.sdk.osx-arm64/9.5.1",
+      "hashPath": "aspire.dashboard.sdk.osx-arm64.9.5.1.nupkg.sha512"
     },
     "Aspire.Hosting/9.5.1": {
       "type": "package",
@@ -1023,12 +1064,19 @@
       "path": "aspire.hosting.apphost/9.5.1",
       "hashPath": "aspire.hosting.apphost.9.5.1.nupkg.sha512"
     },
-    "Aspire.Hosting.Orchestration.win-x64/9.5.1": {
+    "Aspire.Hosting.NodeJs/9.5.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-PeA/eXDehbwoIGDG8cPXsje4pViGCO2ltHXCZqRaSmyF51pjUsHjs3fN0kFXF0sN10PznjaUyoiRFNtQX3/kLQ==",
-      "path": "aspire.hosting.orchestration.win-x64/9.5.1",
-      "hashPath": "aspire.hosting.orchestration.win-x64.9.5.1.nupkg.sha512"
+      "sha512": "sha512-O+Y74o9+2/EGpQ0UVpYDjr8AXymxEAtm6NyEOfA51/m4+lk5YNHyMt/gItpmB3VWsRapVIQtSaQvx7cBOTt6mA==",
+      "path": "aspire.hosting.nodejs/9.5.1",
+      "hashPath": "aspire.hosting.nodejs.9.5.1.nupkg.sha512"
+    },
+    "Aspire.Hosting.Orchestration.osx-arm64/9.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9n7Q2WwX2d+VYHICSWCwrdqhvYaFLo2ro0Zp6XZwznBk2X05wgLXls5G185fz+5oY5dvL9I5hvpulE7TqnNLLA==",
+      "path": "aspire.hosting.orchestration.osx-arm64/9.5.1",
+      "hashPath": "aspire.hosting.orchestration.osx-arm64.9.5.1.nupkg.sha512"
     },
     "Aspire.Hosting.PostgreSQL/9.5.1": {
       "type": "package",

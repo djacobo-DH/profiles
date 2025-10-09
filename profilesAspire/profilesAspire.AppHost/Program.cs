@@ -24,4 +24,9 @@ builder.AddProject<Projects.profilesAspire_Web>("webfrontend")
     .WithExternalHttpEndpoints()
     .WithReference(apiService);
 
+builder.AddNpmApp("AngularFrontend", "../profile-client")
+    .WithReference(apiService) // conecta el frontend al backend
+    .WithHttpEndpoint(env: "Development")
+    .WithExternalHttpEndpoints();
+
 builder.Build().Run();

@@ -10,21 +10,23 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyMetadata("dcpclipath", ("C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\aspire.hosting.orchestration.win-x64" +
-    "\\9.5.1\\tools\\dcp.exe"))]
-[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", ("C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\aspire.hosting.orchestration.win-x64" +
-    "\\9.5.1\\tools\\ext\\"))]
-[assembly: System.Reflection.AssemblyMetadata("dcpbinpath", ("C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\aspire.hosting.orchestration.win-x64" +
-    "\\9.5.1\\tools\\ext\\bin\\"))]
-[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost")]
+[assembly: System.Reflection.AssemblyMetadata("dcpclipath", ("/Users/davidjacobocastillo/.nuget/packages/aspire.hosting.orchestration.osx-arm64" +
+    "/9.5.1/tools/dcp"))]
+[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", ("/Users/davidjacobocastillo/.nuget/packages/aspire.hosting.orchestration.osx-arm64" +
+    "/9.5.1/tools/ext/"))]
+[assembly: System.Reflection.AssemblyMetadata("dcpbinpath", ("/Users/davidjacobocastillo/.nuget/packages/aspire.hosting.orchestration.osx-arm64" +
+    "/9.5.1/tools/ext/bin/"))]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", ("/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profiles" +
+    "Aspire/profilesAspire.AppHost"))]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "profilesAspire.AppHost.csproj")]
-[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", ("C:\\Users\\DavidJacoboCastillo\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\9.5.1\\t" +
-    "ools\\Aspire.Dashboard.exe"))]
-[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\DavidJacoboCastillo\\Documents\\profilesAspire\\profilesAspire.AppHost\\obj\\")]
+[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", ("/Users/davidjacobocastillo/.nuget/packages/aspire.dashboard.sdk.osx-arm64/9.5.1/t" +
+    "ools/Aspire.Dashboard.dll"))]
+[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", ("/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profiles" +
+    "Aspire/profilesAspire.AppHost/obj/"))]
 [assembly: System.Reflection.AssemblyCompanyAttribute("profilesAspire.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a2519b356499cce9530ff0c26acdc36cfc16d36")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0eb113e84e3b0c9270270d64fd07c2ec4bddcff")]
 [assembly: System.Reflection.AssemblyProductAttribute("profilesAspire.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("profilesAspire.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

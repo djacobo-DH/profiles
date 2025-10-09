@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="profilesAspire.AppHost/profilesAspire.AppHost.csproj" />
+  <Project Path="profilesAspire.ApiService/profilesAspire.ApiService.csproj" />
+  <Project Path="profilesAspire.Web/profilesAspire.Web.csproj" />
+  <Project Path="profilesAspire.ServiceDefaults/profilesAspire.ServiceDefaults.csproj" />
 </Solution>

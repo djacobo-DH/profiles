@@ -17,5 +17,5 @@ public class profilesAspire_AppHost
     /// <summary>
     /// The path to the Aspire Host project.
     /// </summary>
-    public static string ProjectPath => """C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.AppHost""";
+    public static string ProjectPath => """/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.AppHost""";
 }

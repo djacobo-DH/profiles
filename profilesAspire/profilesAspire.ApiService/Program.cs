@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using Microsoft.OpenApi.Models;
 using profilesAspire.ApiService.Models;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,6 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<TodoContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("PostgresConnection")));
 
+
+    
 //Agregamos el frontend 
 builder.Services.AddCors(options =>
 {
@@ -41,3 +43,4 @@ app.UseAuthorization();
 app.MapControllers();
 
 app.Run();
+

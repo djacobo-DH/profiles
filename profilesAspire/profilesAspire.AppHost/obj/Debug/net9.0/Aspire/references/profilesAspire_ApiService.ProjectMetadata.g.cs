@@ -15,5 +15,5 @@ public class profilesAspire_ApiService : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the profilesAspire_ApiService project.
     /// </summary>
-    public string ProjectPath => """C:\Users\DavidJacoboCastillo\Documents\profilesAspire\profilesAspire.ApiService\profilesAspire.ApiService.csproj""";
+    public string ProjectPath => """/Users/davidjacobocastillo/Documents/Programacion/self-learning/profiles/profilesAspire/profilesAspire.ApiService/profilesAspire.ApiService.csproj""";
 }
